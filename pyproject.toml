@@ -1,0 +1,13 @@
+[project]
+name = "comfyui-fluxprogressivelockedupscale"
+description = "Single-node, 3-stage Flux pipeline: base generation, progressive locked-noise upscale, and an optional refine pass. Driven by any SAMPLER (e.g. RES4LYF ClownSampler) and preserves composition across resolution changes via orthogonal subspace noise locking."
+version = "1.0.0"
+license = { text = "MIT" }
+
+[project.urls]
+Repository = "https://github.com/lookuters22/ComfyUI-FluxProgressiveLockedUpscale"
+
+[tool.comfy]
+PublisherId = "lookuters22"
+DisplayName = "ComfyUI-FluxProgressiveLockedUpscale"
+Icon = ""
